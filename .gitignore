@@ -1,0 +1,13 @@
+# Ignore Word Documents
+*.docx
+
+# Python virtual environment & caches
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+
+# Node dependencies & builds
+node_modules/
+dist/
+.vite/
